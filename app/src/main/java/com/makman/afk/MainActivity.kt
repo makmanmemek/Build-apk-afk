@@ -1,4 +1,4 @@
-package com.makman.afk
+package com.renu.cloud
 
 import android.app.Activity
 import android.os.Bundle
