@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.makman.afk"
+    namespace = "com.renu.cloud"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.makman.afk"
+        applicationId = "com.renu.cloud"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
